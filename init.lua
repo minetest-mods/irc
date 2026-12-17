@@ -148,6 +148,7 @@ function irc.connect()
 		username = irc.config.username,
 		realname = irc.config.realname,
 	})
+	irc.conn.fallback_nick = irc.config.fallback_nick
 	irc.doHook(irc.conn)
 
 	-- We need to swap the `require` function again since
