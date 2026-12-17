@@ -30,6 +30,7 @@ end
 -------------------------
 
 setting("string", "nick", nil, true) -- Nickname
+setting("string", "fallback_nick", "defaultFallback") -- fallback Nick
 setting("string", "server", nil, true) -- Server address to connect to
 setting("number", "port", 6667) -- Server port to connect to
 setting("string", "NSPass") -- NickServ password
