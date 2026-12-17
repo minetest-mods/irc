@@ -9,6 +9,9 @@ irc.auto_connect (Auto-connect on load) bool true
 # '{', '}', '[', ']', '|', '^', '-', or '_'.
 irc.nick (Bot nickname) string Minetest
 
+# Fallback nick in case original is in use
+irc.fallback_nick = FallbackNick
+
 # Server to connect to.
 irc.server (IRC server) string irc.freenode.net
 
